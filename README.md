@@ -10,11 +10,11 @@
 
 |------|-------------|--------|
 
-| Task 1 | AWS EC2 Setup + Nginx Web Server | ✅ Done |
+| Task 1 | AWS EC2 Setup + Nginx Web Server |  Done |
 
-| Task 2 | Static Website Hosting on AWS S3 | ✅ Done |
+| Task 2 | Static Website Hosting on AWS S3 |  Done |
 
-| Task 3 | Cloud Architecture Design (3-tier) | ✅ Done |
+| Task 3 | Cloud Architecture Design (3-tier) |  Done |
 
 
 
